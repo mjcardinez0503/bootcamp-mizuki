@@ -1,0 +1,22 @@
+.block {
+    border: 1px solid red;
+    width: 500px;
+    display: block;
+}
+
+.inline {
+    border: 1px solid blue;
+    display: inline;
+    width: 500px;
+}
+
+.inline-block {
+    border: 1px solid green;
+    display: inline-block;
+    width: 80px;
+    height: 50px;
+}
+
+.none {
+    display: none;
+}

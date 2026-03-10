@@ -1,0 +1,21 @@
+.float-left {
+    width: 500px;
+    border: 1px solid red;
+    float: left;
+}
+
+.float-right {
+    width: 500px;
+    border: 1px solid blue;
+    float: right;
+}
+
+.right {
+    text-align: right;
+    border: 1px solid green;
+    clear: both;
+}
+
+.left {
+    clear: left;
+}
